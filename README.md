@@ -1,97 +1,93 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="100%">
-
 # Hi There! 👋 I'm Pawan Dubey
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&multiline=true&width=800&height=100&lines=B.Tech+CSE+(AIML)+%7C+Full+Stack+Developer;C+%2F+C%2B%2B+%2F+Python+%2F+JavaScript+%2F+SQL;Aspiring+Data+Analyst+%7C+SQL+%E2%80%A2+Power+BI+%E2%80%A2+Python" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&multiline=true&width=800&height=100&lines=Aspiring+Software+Engineer;Full-Stack+%2B+AI%2FML+Developer;Turning+ideas+into+working+software" alt="Typing SVG" />
 
-<br>
+### 🌐 Socials
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pawan-dubey-/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pawandubey2105@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=pawandubey23&style=for-the-badge&color=blue)
-
-</div>
 
 ---
 
 ## 🚀 About Me
 
-I'm a final-year B.Tech Computer Science (AIML) student who loves turning ideas into working software — from full-stack web apps to AI-powered tools. I enjoy solving problems with clean code and exploring how AI/ML can make everyday tools smarter.
+I'm a final-year B.Tech Computer Science (AIML) student who loves turning ideas into working software — from full-stack web apps to AI-powered tools.
 
 - 💻 Building scalable, real-world software solutions
 - 🤖 Exploring AI/ML applications in full-stack projects
 - 📊 Diving into data analysis and visualization
-
-🎓 **Education:** B.Tech in Computer Science (Specialization in AIML), ITS Engineering College
-
-⚙️ **Current Interests:** Machine Learning & Deep Learning basics • Data Analysis with SQL & Power BI • Backend development with Node.js/Express • Building AI-powered full-stack apps
-
-🤝 **Open to:** Internship opportunities and Full-Time roles (PPO)
+- 🎓 B.Tech CSE (AIML), ITS Engineering College
+- 🤝 Open to Internship & Full-Time opportunities
 
 ---
 
-## 🧠 Tech Stack
+## 💻 Tech Stack
 
-**Languages:** C • C++ • JavaScript • Python • SQL
+**Languages**
 
-**Web Technologies:** HTML5 • CSS3 • React JS
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
-**Backend Development:** Node.js • Express.js
+**Frontend**
 
-**Database:** MongoDB
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-**AI/ML & Data:** NumPy • Pandas • Scikit-Learn • Keras • NLP (spaCy, NLTK)
+**Backend & Database**
 
-**OOP Concepts:** Encapsulation • Inheritance • Polymorphism • Abstraction
+![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404d59?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 
-**Data Structures & Algorithms:** Arrays • Linked Lists • Trees • Graphs • Dynamic Programming • STL (C++)
+**AI/ML & Data**
 
-**Tools & Platforms:** Git • GitHub • Postman • VS Code • Google Colab • Kaggle • Power BI • Excel • AWS (Certified)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 ---
 
 ## 🔥 Featured Projects
 
-### 🎯 HireLense-AI
-An AI-powered full-stack web application that analyzes a Resume, Job Description, and user profile to generate a detailed career-fit report. Delivers an intelligent breakdown of role match and actionable insights for profile improvement.
-**Tech:** *MERN Stack*
-> GitHub link coming soon
+### 🎯 [HireLense-AI](https://github.com/pawandubey23/HireLense-AI)
+An AI-powered full-stack web application that analyzes a Resume, Job Description, and user profile to generate a detailed career-fit report — with an intelligent breakdown of role match and actionable insights for profile improvement.
+**Tech:** MERN Stack (MongoDB, Express, React, Node.js)
 
-### 📄 Nexus — Resume Assistant
-An intelligent resume assistant that analyzes resumes against job descriptions and optimizes them to boost ATS score, plus a built-in feature to build resumes from scratch using professional templates.
-**Tech:** *Python* • *Streamlit* • *OpenAI API* • *NLP (spaCy, NLTK)* • *Scikit-learn* • *Pandas* • *NumPy* • *PyPDF2* • *pdfplumber* • *python-docx* • *HTML/CSS*
+### 📄 [Nexus — Resume Assistant](https://github.com/pawandubey23/RESUME-ASSISTENT---NEXUS)
+An intelligent resume assistant that analyzes resumes against job descriptions and optimizes them to boost ATS score, with a built-in resume builder using professional templates.
+**Tech:** Python • Streamlit • OpenAI API • NLP (spaCy, NLTK) • Scikit-learn • Pandas • NumPy
 
-[🔗 View Repository](https://github.com/pawandubey23/RESUME-ASSISTENT---NEXUS)
+### 🚢 [Titanic Survival Prediction](https://github.com/pawandubey23/Titanic-Survival-Prediction--AIML-)
+Titanic survival prediction using Logistic Regression, with an interactive Streamlit web app for live predictions and model explainability.
+**Tech:** Python • Scikit-learn • Streamlit
 
 ---
 
 ## 📊 GitHub Stats
 
-<div align="center">
+![Pawan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=pawandubey23&show_icons=true&theme=dark&hide_border=true&count_private=true)
 
-<img src="https://github-readme-stats.vercel.app/api?username=pawandubey23&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Pawan's GitHub Stats" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=pawandubey23&theme=dark&hide_border=true" alt="Pawan's GitHub Streak" height="165"/>
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pawandubey23&layout=compact&theme=dark&hide_border=true)
 
-</div>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=pawandubey23&theme=dark&hide_border=true)
 
 ---
 
 ## 📫 Connect With Me
 
-<div align="center">
-
 [LinkedIn](https://www.linkedin.com/in/pawan-dubey-/) • [Email](mailto:pawandubey2105@gmail.com) • [GitHub](https://github.com/pawandubey23)
-
-</div>
 
 ---
 
-<div align="center">
-
 ### 💡 "Writing clean code today, building smarter solutions for tomorrow."
-
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" alt="snake animation" />
-
-</div>
